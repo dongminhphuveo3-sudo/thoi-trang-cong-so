@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THỜI TRANG CÔNG SỞ | Professional & Elegant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 glass-nav" id="navbar">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold font-serif text-blue-900 tracking-wider" id="nav-brand">BRAND</a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium text-slate-600">
+                <a href="#home" class="hover:text-blue-900 transition">Trang chủ</a>
+                <a href="#collection" class="hover:text-blue-900 transition">Bộ sưu tập</a>
+                <a href="#mixmatch" class="hover:text-blue-900 transition">Mix & Match</a>
+                <a href="#about" class="hover:text-blue-900 transition">Về chúng tôi</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <button onclick="window.location.href='#contact'" class="hidden md:block bg-blue-900 text-white px-5 py-2 rounded-sm hover:bg-blue-800 transition">Liên hệ</button>
+                <button class="md:hidden p-2" id="mobile-menu-btn">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img id="hero-bg" src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?q=80&w=2000&auto=format&fit=crop" alt="Office Fashion" class="w-full h-full object-cover opacity-90">
+            <div class="absolute inset-0 bg-gradient-to-r from-slate-900/80 to-slate-900/30"></div>
+        </div>
+        <div class="relative z-10 text-center text-white px-6">
+            <h1 id="hero-title" class="text-4xl md:text-6xl font-serif font-bold mb-6 leading-tight animate-fade-up">Nâng Tầm Phong Cách Công Sở</h1>
+            <p id="hero-subtitle" class="text-lg md:text-xl font-light mb-8 max-w-2xl mx-auto opacity-90 animate-fade-up delay-100">Thiết kế tối giản, chất liệu cao cấp, mang lại sự tự tin và chuyên nghiệp.</p>
+            <a href="#collection" class="inline-block bg-[#d4af37] text-white px-8 py-3 rounded-sm font-medium hover:bg-[#b8962e] transition transform hover:scale-105 animate-fade-up delay-200">Khám phá ngay</a>
+        </div>
+    </section>
+
+    <!-- Category & Products -->
+    <section id="collection" class="py-20 container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-serif font-bold text-blue-900 mb-4">Bộ Sưu Tập Mới</h2>
+            <div class="flex justify-center space-x-4 mb-8">
+                <button class="filter-btn active px-6 py-2 rounded-full border border-blue-900 bg-blue-900 text-white transition" data-filter="all">Tất cả</button>
+                <button class="filter-btn px-6 py-2 rounded-full border border-blue-900 text-blue-900 hover:bg-blue-50 transition" data-filter="nam">Nam</button>
+                <button class="filter-btn px-6 py-2 rounded-full border border-blue-900 text-blue-900 hover:bg-blue-50 transition" data-filter="nu">Nữ</button>
+            </div>
+        </div>
+        
+        <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- JS Rendered Products -->
+        </div>
+    </section>
+
+    <!-- Mix & Match -->
+    <section id="mixmatch" class="py-20 bg-slate-100">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="w-full md:w-1/2 mb-10 md:mb-0 pr-0 md:pr-12">
+                <h2 class="text-3xl font-serif font-bold text-blue-900 mb-6">Mix & Match: Gợi ý Set đồ</h2>
+                <p class="text-slate-600 mb-6 leading-relaxed">
+                    Không chỉ bán quần áo, chúng tôi mang đến giải pháp thời trang toàn diện. 
+                    Sự kết hợp hoàn hảo giữa áo sơ mi slim-fit và quần âu không ly tạo nên vẻ ngoài lịch lãm, hiện đại.
+                </p>
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-center text-slate-700"><i data-lucide="check-circle" class="w-5 h-5 text-[#d4af37] mr-3"></i> Chất liệu vải không nhăn, thoáng khí</li>
+                    <li class="flex items-center text-slate-700"><i data-lucide="check-circle" class="w-5 h-5 text-[#d4af37] mr-3"></i> Form dáng chuẩn Á Đông</li>
+                    <li class="flex items-center text-slate-700"><i data-lucide="check-circle" class="w-5 h-5 text-[#d4af37] mr-3"></i> Dễ dàng phối đồ linh hoạt</li>
+                </ul>
+                <button onclick="window.location.href='#contact'" class="text-blue-900 font-bold border-b-2 border-blue-900 pb-1 hover:text-[#d4af37] hover:border-[#d4af37] transition">Tư vấn trọn bộ</button>
+            </div>
+            <div class="w-full md:w-1/2">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1548454873-ba168e5e9273?q=80&w=1000&auto=format&fit=crop" alt="Mix and Match" class="rounded-lg shadow-xl">
+                    <div class="absolute -bottom-6 -left-6 bg-white p-6 shadow-lg rounded-sm hidden md:block">
+                        <p class="font-serif text-xl font-bold text-blue-900">Signature Look</p>
+                        <p class="text-sm text-slate-500">Office Collection 2023</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section id="about" class="py-20 container mx-auto px-6">
+        <h2 class="text-3xl font-serif font-bold text-center text-blue-900 mb-12">Khách Hàng Nói Gì</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="reviews-grid">
+            <!-- Rendered via JS -->
+        </div>
+    </section>
+
+    <!-- Contact / Footer -->
+    <section id="contact" class="bg-blue-900 text-white py-16">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-serif font-bold mb-6">Đăng Ký Tư Vấn</h3>
+                    <p class="text-blue-200 mb-8">Để lại thông tin để nhận tư vấn size và ưu đãi mới nhất từ chúng tôi.</p>
+                    <form id="lead-form" class="space-y-4">
+                        <input type="text" name="name" placeholder="Họ và tên" required class="w-full px-4 py-3 bg-blue-800 border border-blue-700 text-white placeholder-blue-300 focus:outline-none focus:border-[#d4af37] rounded-sm">
+                        <input type="tel" name="phone" placeholder="Số điện thoại" required class="w-full px-4 py-3 bg-blue-800 border border-blue-700 text-white placeholder-blue-300 focus:outline-none focus:border-[#d4af37] rounded-sm">
+                        <textarea name="message" placeholder="Ghi chú (nhu cầu, size...)" rows="3" class="w-full px-4 py-3 bg-blue-800 border border-blue-700 text-white placeholder-blue-300 focus:outline-none focus:border-[#d4af37] rounded-sm"></textarea>
+                        <button type="submit" class="w-full bg-[#d4af37] hover:bg-[#b8962e] text-white font-bold py-3 rounded-sm transition">Gửi Thông Tin</button>
+                    </form>
+                </div>
+                <div class="flex flex-col justify-between">
+                    <div>
+                        <h3 class="text-xl font-bold mb-4" id="footer-brand">THỜI TRANG CÔNG SỞ</h3>
+                        <div class="space-y-3 text-blue-200">
+                            <p class="flex items-center"><i data-lucide="map-pin" class="w-5 h-5 mr-3"></i> <span id="contact-addr">Sky Building, Q1, HCM</span></p>
+                            <p class="flex items-center"><i data-lucide="phone" class="w-5 h-5 mr-3"></i> <span id="contact-phone">19110068</span></p>
+                            <p class="flex items-center"><i data-lucide="mail" class="w-5 h-5 mr-3"></i> <span id="contact-email">thoitrangcongso@gmail.com</span></p>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <p class="mb-4 font-medium">Kết nối với chúng tôi</p>
+                        <div class="flex space-x-4" id="social-links">
+                            <!-- Social Icons -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-blue-800 mt-12 pt-8 text-center text-blue-400 text-sm">
+                &copy; 2023 THỜI TRANG CÔNG SỞ. All rights reserved.
+            </div>
+        </div>
+    </section>
+
+    <!-- Widgets -->
+    <div id="chatbot-container"></div>
+
+    <!-- Scripts -->
+    <script src="v.js"></script>
+    <script src="chatbot.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
